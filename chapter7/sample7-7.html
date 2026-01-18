@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample7-7</title>
+    <meta charset="UTF-8">
+
+</head>
+<body>
+    <h1>果物の種類</h1>
+    <ul>
+        <li>りんご</li>
+        <li>みかん</li>
+        <li>バナナ</li>
+    </ul>
+    <!-- リストを操作するDOM操作のスクリプト -->
+    <script>
+        //  ulタグのリストの要素を取得
+        let element = document.querySelector("ul");
+        // リストの最後の子要素として追加
+        let liLast = document.createElement("li");
+        liLast.textContent = "メロン";
+        //  リストの最後に要素を追加
+        element.appendChild(liLast);
+    </script>
+</body>
+</html>

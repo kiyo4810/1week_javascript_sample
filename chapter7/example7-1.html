@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example7-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>人気のフルーツ一覧</h1>
+    <ul>
+    </ul>
+    <script>
+        //  ulタグのリストの要素を取得
+        let element = document.querySelector("ul");
+        //  fruitsの配列
+        let fruits = ["りんご","もも","バナナ"];
+        for(let i = 0; i < fruits.length; i++){
+            //  liタグの要素のオブジェクトを生成
+            let liLast = document.createElement("li");
+            //  テキストの入力
+            liLast.textContent = fruits[i];
+            //  ulオブジェクトに追加
+            element.appendChild(liLast);
+        }
+    </script>
+</body>
+</html>

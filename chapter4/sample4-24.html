@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample4-24</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>国の一覧</h1>
+    <table border="1" style="border-collapse:collapse">
+        <tr>
+            <th>英語の国名</th><th>日本語の国名</th>
+        </tr>
+        <script>
+            let countries = {
+                Japan:"日本",
+                USA:"アメリカ",
+                China:"中国",
+                Korea:"韓国"
+            };
+            for(let key in countries){
+                document.write("<tr>");
+                document.write("<th>" + key + "</th>");
+                document.write("<td>" + countries[key] + "</td>");
+                document.write("</tr>");
+            }
+        </script>
+    </table>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample6-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>オブジェクトのサンプル（1）</h1>
+    <script>
+        //  オブジェクトの定義
+        let person = {
+            //  プロパティ
+            name:"",
+            age:0,
+            //  メソッド
+            information:function(){
+                return "名前:" + this.name + "&nbsp;年齢:" + this.age;
+            }
+        }
+        //  プロパティの値を代入
+        person.name = "山田太郎";
+        person.age = 18;
+        //  情報の表示
+        let info = person.information();
+        document.write("<p>" + info + "</p>");
+    </script>
+</body>

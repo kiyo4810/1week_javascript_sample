@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample6-15</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>静的メソッドのサンプル</h1>
+    <script>
+        //  静的プロパティを持つクラス
+        class Car{
+            //  生産台数（静的プロパティ）
+            static number = 0;
+            //  コンストラクタ
+            constructor(){
+                //  生産台数を増やす（①）
+                Car.number++;
+                //  製造番号を設定（②）
+                this.serial = Car.number;
+            }
+            //  製造番号の取得
+            getSerial(){
+                return this.serial;
+            }
+            //  静的メソッド（生産台数の取得）
+            static getNumber(){
+                return "自動車の生産台数:" + Car.number;
+            }
+        }
+        //  生産台数の表示
+        document.write("<p>" + Car.getNumber() + "</p>");
+        //  自動車クラスのインスタンスの生成
+        car1 = new Car();
+        car2 = new Car();
+        //  情報の表示
+        document.write("<p>car1のシリアル番号:" + car1.getSerial() + "</p>");
+        document.write("<p>car2のシリアル番号:" + car2.getSerial() + "</p>");
+        //  生産台数の表示
+        document.write("<p>" + Car.getNumber() + "</p>");
+    </script>
+</body>
+</html>

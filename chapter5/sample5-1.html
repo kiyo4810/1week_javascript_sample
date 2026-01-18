@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample5-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>関数のサンプル①</h1>
+    <script>
+        //  平均値を求めるavg関数
+        function avg(n1, n2){
+            let n = (n1 + n2) / 2.0;
+            return n;
+        }
+        //  関数の引数の準備
+        let num1 = 11;
+        let num2 = 16;
+        //  関数の呼び出し
+        let n = avg(num1, num2);
+        //  結果の出力
+        document.write("<p>" + num1 + "と" + num2 + "の平均値は" + n + "です。</p>");
+    </script>
+</body>
+</html>

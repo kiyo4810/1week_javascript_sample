@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample7-8</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>果物の種類</h1>
+    <ul id="fruit">
+        <li id="list1">りんご</li>
+        <li id="list2">みかん</li>
+        <li id="list3">バナナ</li>
+    </ul>
+    <!-- DOM操作 -->
+    <script>
+        //  ulタグのリストの要素をidで指定して取得
+        let element = document.getElementById("fruit");
+        // リストの最後の子要素として追加（idをlist4とする）
+        let liLast = document.createElement("li");
+        liLast.textContent = "メロン";
+        liLast.id = "list4";
+        //  リストの最後に要素を追加
+        element.appendChild(liLast);
+        //  list2の内容を変更
+        let list2 = document.getElementById("list2");
+        //list2.textContent = "ぶどう";
+        list2.innerHTML = "ぶどう";
+        //  list3の削除
+        let list3 = document.getElementById("list3");
+        list3.remove();
+    </script>
+</body>
+</html>

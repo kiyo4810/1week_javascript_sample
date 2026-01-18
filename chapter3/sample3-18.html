@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample3-18</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>while文のサンプル（3）</h1>
+    <script>
+        let i = 0;
+        //  while文による繰り返し
+        while(i < 5){
+            i++;
+            //  iが2のときループの先頭に戻る
+            if(i == 2){
+                continue;
+            }
+            document.write("<p>" + i + "</p>");
+        }
+    </script>
+</body>
+</html>

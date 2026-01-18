@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample5-4</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>変数のスコープ①</h1>
+    <script>
+        //  グローバル変数の初期化
+        let a = "グローバル";
+        // 関数func
+        function func(){
+            //  ローカル変数の初期化
+            let b = 1;
+            //  グローバル・ローカル両方の変数の値を表示
+            document.write("<h2>関数内の処理</h2>");
+            document.write("<p>a=" + a + "</p>");
+            document.write("<p>b=" + b + "</p>");
+        }
+        // func関数の呼び出し
+        func();
+        //  グローバル・ローカル両方の変数の値を表示
+        document.write("<h2>メインの処理</h2>");
+        document.write("<p>a=" + a + "</p>");
+        //document.write("<p>b=" + b + "</p>");
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+  <head>
+    <title>sample6-11</title>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <h1>オブジェクトのサンプル（2）</h1>
+    <script>
+      //  オブジェクトの定義
+      let person1 = {
+        //  プロパティ
+        name: "",
+        age: 0,
+        //  メソッド
+        information: function () {
+          return "名前:" + this.name + "&nbsp;年齢:" + this.age;
+        },
+      };
+      let person2 = {
+        //  プロパティ
+        name: "",
+        age: 0,
+        //  メソッド
+        information: function () {
+          return "名前:" + this.name + "&nbsp;年齢:" + this.age;
+        },
+      };
+      //  person1のプロパティの値を代入
+      person1.name = "山田太郎";
+      person1.age = 18;
+      //  person2のプロパティの値を代入
+      person2.name = "佐藤花子";
+      person2.age = 17;
+      //  情報の表示
+      document.write("<p>" + person1.information() + "</p>");
+      document.write("<p>" + person2.information() + "</p>");
+
+      //  以下練習用自分コード
+      //   let person3 = {
+      //     name: "",
+      //     age: 0,
+      //     info: function () {
+      //       return `名前は${this.name}で年齢は${this.age}ですよ`;
+      //     },
+      //   };
+      //   let person4 = {
+      //     name: "",
+      //     age: 0,
+      //     info: function () {
+      //       return `名前は${this.name}で年齢は${this.age}ですよ`;
+      //     },
+      //   };
+      //   person3.name = "あき";
+      //   person3.age = 42;
+      //   person4.name = "きよ";
+      //   person4.age = 54;
+      //   let newP = document.createElement("p");
+      //   newP.textContent = person3.info();
+      //   document.body.appendChild(newP);
+
+      //   let newP2 = document.createElement("p");
+      //   newP2.textContent = person4.info();
+      //   document.body.appendChild(newP2);
+    </script>
+  </body>
+</html>

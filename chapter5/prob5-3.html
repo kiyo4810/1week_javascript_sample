@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>prob5-3</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>住みたい街ランキング</h1>
+    <table border="1" style="border-collapse:collapse">
+        <tr>
+            <th>順位</th><th>住みたい街</th><th>都道府県</th>
+        </tr>
+        <script>
+            let staff = [
+                [1, "横浜市", "神奈川県"],
+                [2, "札幌市", "北海道"],
+                [3, "福岡市", "福岡県"],
+                [4, "名古屋市", "愛知県"],
+                [5, "世田谷区", "東京都"]
+            ];
+            //  外側のforEach
+            staff.forEach(function(data){
+                document.write("<tr>");
+                //  内側のforEach
+                data.forEach(function(item){
+                    document.write("<td>" + item + "</td>");
+                });
+                document.write("</tr>");
+            });
+        </script>
+    </table>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>prob5-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>最小値を求める関数</h1>
+    <script>
+        //  最小値を求める関数
+        function minNumber(n1, n2){
+            if(n1 < n2){
+                //  n1のほうが小さければn1を返す
+                return n1;
+            }
+            //  そうでなければn2を返す
+            return n2;
+        }
+        //  引数の準備
+        let num1 = 11;
+        let num2 = 16;
+        //  関数の呼び出し
+        let n = minNumber(num1, num2);
+        //  結果の出力
+        document.write("<p>" + num1 + "と" + num2 + "のうち小さい値は" + n + "です。</p>");
+    </script>
+</body>
+</html>

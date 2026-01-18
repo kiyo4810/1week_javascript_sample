@@ -1,0 +1,20 @@
+▼例題2-2（1）の答え
+console.log(19);
+
+
+▼例題2-2（2）の答え
+console.log(2.31);
+
+
+▼例題2-3の答え
+console.log(5 + 2); 
+console.log(8 / 4);
+console.log(-4 * 2.7);
+console.log(1.1 - 5.1 * 2.7); 
+console.log((1.1 - 5.1) * 2.7);
+
+
+▼例題2-4の答え（example2-4）
+let s = "Hello";
+s += "Web";
+console.log(s);

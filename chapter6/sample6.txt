@@ -1,0 +1,40 @@
+▼sample6-2
+let person = {};
+
+
+▼sample6-3
+person;
+
+
+▼sample6-4
+person.name = "山田太郎";
+person;
+
+
+▼sample6-5
+person.age = 18;
+person;
+
+
+▼sample6-6
+person.information = function(){
+  return "名前は" + this.name + "、年齢は" + this.age + "歳";
+};
+
+
+▼sample6-7
+person;
+
+
+▼sample6-8
+console.log(person.information());
+
+
+▼sample6-9
+delete person.information;
+person;
+
+
+▼sample6-10
+delete person.age;
+person;

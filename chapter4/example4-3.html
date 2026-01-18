@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example4-3</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>人口が多い都道府県</h1>
+        <table border="1" style="border-collapse:collapse">
+            <tr>
+                <th>順位</th></th><th>名前</th><th>県庁所在地</th><th>人口</th><th>HP</th>
+            </tr>
+            <script>
+                // 都道府県情報の配列
+                let prefectures = [
+                    {
+                        名前:"東京都",
+                        県庁所在地:"東京",
+                        人口:"14,040,732",
+                        HP:"https://www.metro.tokyo.lg.jp/"
+                    },
+                    {
+                        名前:"神奈川県",
+                        県庁所在地:"横浜市",
+                        人口:"9,232,794",
+                        HP:"https://www.pref.kanagawa.jp/"
+                    },
+                    {
+                        名前:"大阪府",
+                        県庁所在地:"大阪市",
+                        人口:"8,787,414",
+                        HP:"https://www.pref.osaka.lg.jp/"
+                    },
+                    {
+                        名前:"愛知県",
+                        県庁所在地:"名古屋市",
+                        人口:"7,497,521",
+                        HP:"https://www.pref.aichi.jp/"
+                    }
+                ];
+                //  順位
+                let rank = 1;
+                //  GAFAMのデータの概要を取得
+                for(let prefecture of prefectures){
+                    document.write("<tr>");
+                    document.write("<td>" + rank + "</td>");
+                    // 各行の要素を取得
+                    for(let key in prefecture){
+                        //  キーから企業情報を取得する
+                        let data = prefecture[key];
+                        // キー名がHPの場合のみハイパーリンクを生成する
+                        if(key == "HP"){
+                            data = "<a href=\"" + data + "\">" + data + "</a>";
+                        }
+                        //  企業情報を出力する
+                        document.write("<td>" + data + "</td>");
+                    }
+                    document.write("</tr>");
+                    //  順位の値の更新
+                    rank++;
+                }
+            </script>
+        </table>
+    </ul>
+</body>
+</html>

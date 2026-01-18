@@ -1,0 +1,28 @@
+▼sample3-2
+let num = 100;
+console.log(num >= 100);
+
+
+▼sample3-3
+num = 1;
+console.log(num >= 100);
+
+
+▼sample3-4
+num >= 100
+
+
+▼sample3-5
+1 == 1
+
+
+▼sample3-6
+1 === 1
+
+
+▼sample3-7
+1 == "1"
+
+
+▼sample3-8
+1 === "1"

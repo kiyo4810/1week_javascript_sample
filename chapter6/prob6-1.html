@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>prob6-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>国の情報</h1>
+    <script>
+        //  国の情報クラス
+        class Country{
+            //  コンストラクタ
+            constructor(name, population, capital){
+                this.name = name;
+                this.population = population;
+                this.capital = capital;
+            }
+            information(){
+                return this.name + "の人口は" + this.population + "億人、" + "首都は" + this.capital;
+            }
+        }
+        //  インスタンスの生成
+        let country = new Country("日本", 1.2, "東京");
+        //  情報の表示
+        let info = country.information();
+        document.write("<p>" + info + "</p>");
+    </script>
+</body>
+</html>

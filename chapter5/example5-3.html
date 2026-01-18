@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example5-3</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>名前を入力</h1>
+    <!-- ボタンを配置 -->
+    <p>あなたの名前を入力してボタンを押してください</p>
+    <input type="text" id="name" placeholder="例）山田太郎">
+    <br>
+    <input type="button" value="ボタン" id="btn">
+    <!-- イベント処理 -->
+    <script>
+        //  ボタンのオブジェクトを取得する
+        let button = document.getElementById("btn");
+        //  ボタンの処理を関数として記述する
+        button.addEventListener("click", function(){
+            //  テキストを取得する
+            let input = document.getElementById("name");
+            if(input.value == ""){
+                window.alert("名前を入力してください");
+            }else{
+                window.alert("あなたのお名前:" + input.value);
+            }
+        });
+    </script>
+</body>
+</html>

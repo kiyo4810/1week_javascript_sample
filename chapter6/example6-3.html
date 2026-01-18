@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example6-3</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>社員データ</h1>
+    <table border="1" style="border-collapse:collapse">
+        <tr>
+            <th>名前</th><th>年齢</th><th>出身地</th>
+        </tr>
+        <script>
+            //  Staffクラス
+            class Staff{
+                constructor(name, age, birthplace){
+                    this.name = name;
+                    this.age = age;
+                    this.birthplace = birthplace;
+                }
+            }
+            //  インスタンスの生成
+            const staff = [];
+            staff.push(new Staff("佐藤", 41, "東京"));
+            staff.push(new Staff("鈴木", 25, "大阪"));
+            staff.push(new Staff("林", 34, "札幌"));
+            //  結果の出力
+            staff.forEach(function(data){
+                document.write("<tr>");
+                for(let key in data){
+                    document.write("<td>" + data[key] + "</td>");
+                }
+                document.write("</tr>");
+            });
+        </script>
+    </table>
+</body>
+</html>

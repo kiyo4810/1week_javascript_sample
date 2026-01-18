@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>prob7-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>国の一覧</h1>
+    <table border="1" style="border-collapse:collapse">
+        <tr>
+            <th>英語の国名</th><th>日本語の国名</th>
+        </tr>
+    </table>
+    <script>
+        //  国のデータ
+        let countries = {
+            Japan:"日本",
+            USA:"アメリカ",
+            China:"中国",
+            Korea:"韓国"
+        };
+        //  結果の出力
+        for(let key in countries){
+            //  tableタグのリストの要素を取得
+            let table = document.querySelector("table");
+            // テーブルの最後の子要素としてtrタグの要素追加
+            let trLast = document.createElement("tr");
+            //  trタグの子要素となるth、tdタグの要素のオブジェクトを作成
+            let th = document.createElement("th");
+            th.textContent = key;
+            let td = document.createElement("td");
+            td.textContent = countries[key];
+            //  trLastの子要素としてth、tdを追加
+            trLast.appendChild(th);
+            trLast.appendChild(td);
+            //  テーブルの最後にtrLast要素を追加
+            table.appendChild(trLast);
+        }
+    </script>
+</body>
+</html>

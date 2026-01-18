@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample6-13</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>クラスのサンプル（2）</h1>
+    <script>
+        //  オブジェクトの定義
+        class Person{
+            constructor(name, age){
+                this.name = name;
+                this.age = age;
+            }
+            //  メソッド
+            information(){
+                return "名前:" + this.name + "&nbsp;年齢:" + this.age;
+            }
+        }
+        //　インスタンスを生成し配列に挿入
+        let persons = [];
+        persons.push(new Person("山田太郎", 18));
+        persons.push(new Person("佐藤花子", 17));
+        //  情報の表示
+        persons.forEach(function(person){
+            document.write("<p>" + person.information() + "</p>");
+        });
+    </script>
+</body>
+</html>

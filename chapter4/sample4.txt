@@ -1,0 +1,75 @@
+▼sample4-4
+let animals = ["dog", "cat", "bird"];
+
+
+▼sample4-5
+console.log(animals[0]);
+
+
+▼sample4-6
+console.log(animals[1]);
+console.log(animals[2]);
+
+
+▼sample4-7
+console.log(animals);
+
+
+▼sample4-8
+console.log(animals.length);
+
+
+▼sample4-9
+animals[2] = "lion";
+console.log(animals);
+
+
+▼sample4-10
+animals.push("tiger");
+console.log(animals);
+
+
+▼sample4-11
+animals.unshift("elephant");
+console.log(animals);
+
+
+▼sample4-12
+animals.pop();
+console.log(animals);
+
+
+▼sample4-13
+animals.shift();
+console.log(animals);
+
+
+▼sample4-17
+let dict = {apple:"りんご", banana:"バナナ", orange:"オレンジ"};
+
+
+▼sample4-18
+console.log(dict.apple);
+
+
+▼sample4-19
+console.log(dict["apple"]);
+
+
+▼sample4-20
+console.log(dict);
+
+
+▼sample4-21
+dict.apple = "林檎";
+console.log(dict);
+
+
+▼sample4-22
+dict.grape = "ぶどう";
+console.log(dict);
+
+
+▼sample4-23
+delete dict.orange;
+console.log(dict);

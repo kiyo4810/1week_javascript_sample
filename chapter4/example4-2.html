@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example4-2</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>社員データ</h1>
+    <table border="1" style="border-collapse:collapse">
+        <tr>
+            <th>名前</th><th>年齢</th><th>出身地</th>
+        </tr>
+        <script>
+            const staff = [
+                ["佐藤", 41, "東京"],
+                ["鈴木", 25, "大阪"],
+                ["林", 34, "札幌"]
+            ];
+            for(let line of staff){
+                document.write("<tr>");
+                for(let elem of line){
+                    document.write("<td>" + elem + "</td>");
+                }
+                document.write("</tr>");
+            }  
+        </script>
+    </table>
+</body>
+</html>

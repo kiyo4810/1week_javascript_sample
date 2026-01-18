@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample7-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>継承のサンプル（1）</h1>
+    <ul id="studentlist">
+    </ul>
+    <script>
+        //  クラスの定義
+        class Calc{
+            //  コンストラクタ
+            constructor(a, b){
+                this.a = a;
+                this.b = b;
+            }
+            //  加算メソッド
+            add(){
+                let ans = this.a + this.b;
+                return ans;
+            }
+            //  減算メソッド
+            sub(){
+                let ans = this.a - this.b;
+                return ans;
+            }
+        }
+        //  サブクラスの定義
+        class ExCalc extends Calc{
+            //  乗算メソッド
+            mul(){
+                let ans = this.a * this.b;
+                return ans;
+            }
+            //  除算メソッド
+            div(){
+                let ans = this.a / this.b;
+                return ans;
+            }
+        }
+        //  計算処理
+        calc = new ExCalc(10,5);
+        document.write("<p>a=" + calc.a + "</p>");
+        document.write("<p>b=" + calc.b + "</p>");
+        document.write("<p>a+b=" + calc.add() + "</p>");
+        document.write("<p>a-b=" + calc.sub() + "</p>");
+        document.write("<p>a×b=" + calc.mul() + "</p>");
+        document.write("<p>a÷b=" + calc.div() + "</p>");
+    </script>
+</body>
+</html>

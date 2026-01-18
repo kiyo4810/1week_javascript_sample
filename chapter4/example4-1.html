@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example4-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>数字を英語で表現する</h1>
+    <table border="1" style="border-collapse:collapse">
+        <tr>
+            <th>数字</th><th>英語</th>
+        </tr>
+        <script>
+            let numbers = ["zero", "one", "two"," three"," four"," five"];
+            for(let i = 0; i < numbers.length; i++){
+                document.write("<tr>");
+                document.write("<td>" + i + "</td>");
+                document.write("<td>" + numbers[i] + "</td>");
+                document.write("</tr>");
+            }
+        </script>
+    </table>
+</body>
+</html>

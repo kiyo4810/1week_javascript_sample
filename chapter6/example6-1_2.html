@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example6-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>計算オブジェクト</h1>
+    <script>
+        //  オブジェクトの定義
+        const calc = {
+            //  プロパティ
+            a:0,
+            b:0,
+            //  加算メソッド
+            add:function(){
+                let ans = this.a + this.b;
+                return ans;
+            },
+            //  減算メソッド
+            sub:function(){
+                let ans = this.a - this.b;
+                return ans;
+            }
+        }
+        //  メソッドの追加
+        calc.mul = function(){
+            let ans = this.a * this.b;
+                return ans;            
+        }
+        calc.div = function(){
+            let ans = this.a / this.b;
+                return ans;            
+        }
+        //  計算処理
+        calc.a = 10;
+        calc.b = 5;
+        document.write("<p>a=" + calc.a + "</p>");
+        document.write("<p>b=" + calc.b + "</p>");
+        document.write("<p>a+b=" + calc.add() + "</p>");
+        document.write("<p>a-b=" + calc.sub() + "</p>");
+        document.write("<p>a×b=" + calc.mul() + "</p>");
+        document.write("<p>a÷b=" + calc.div() + "</p>");
+    </script>
+</body>
+</html>

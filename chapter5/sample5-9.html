@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample5-9</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>フォームサンプル（3）</h1>
+    <!-- ボタンを配置 -->
+    <p>ボタンを押してください</p>
+    <input type="button" value="ボタン" id="btn">
+    <!-- イベント処理のスクリプト -->
+    <script>
+        //  ボタンのオブジェクトを取得する
+        let button = document.getElementById("btn");
+        //  ボタンの処理を関数として記述する
+        button.addEventListener("click", function(){
+            window.alert("ボタンが押されました");
+        });
+    </script>
+</body>
+</html>

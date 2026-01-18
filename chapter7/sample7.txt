@@ -1,0 +1,18 @@
+▼sample7-3
+window.alert("HelloJavaScript");
+
+
+▼sample7-4
+alert("HelloJavaScript");
+
+
+▼sample7-10
+let zip=/^[0-9]{3}-[0-9]{4}$/;
+
+
+▼sample7-11
+zip.test("101-0051");
+
+
+▼sample7-12
+zip.test("https://www.impress.co.jp/");

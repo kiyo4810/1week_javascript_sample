@@ -1,0 +1,118 @@
+▼sample2-3
+console.log("HelloConsole.");
+
+
+▼sample2-4
+console.lg("HelloConsole.");
+
+
+▼sample2-5
+console.clear();
+
+
+▼sample2-6
+console.log(5 + 3);
+console.log(5 - 3);
+
+
+▼sample2-7
+console.log(10 * 3);
+console.log(10 / 3);
+console.log(10 % 3);
+
+
+▼sample2-8
+console.log(1 + 2 * 3);
+
+
+▼sample2-9
+console.log((1 + 2) * 3);
+
+
+▼sample2-10
+console.log("ABC" + "DEF");
+
+
+▼sample2-11
+console.log("円周率は" + 3.14 + "です。");
+
+
+▼sample2-12
+console.log("\"エスケープシーケンス\"");
+
+
+▼sample2-13
+let a;
+a = 10;
+console.log(a);
+
+
+▼sample2-14
+let a = 1;
+console.log(a);
+a = 10;
+console.log(a);
+a = "Hello";
+console.log(a);
+
+
+▼sample2-15
+let n1 = 5;
+let n2 = 3;
+let answer = n1 + n2;
+console.log(answer);
+
+
+▼sample2-16
+let s1 = "Java";
+let s2 = "Script";
+let s = s1 + s2;
+console.log(s);
+
+
+▼sample2-17
+let n = 5;
+n = n + 2;
+console.log(n);
+
+
+▼sample2-18
+let n = 5;
+n += 2;
+console.log(n);
+
+
+▼sample2-19
+let n = 5;
+n++;
+console.log(n);
+
+
+▼sample2-20
+const num = 5;
+console.log(num);
+num = 10;
+
+
+▼sample2-21
+let a = 1;
+let b = 2;
+console.log(a + b);
+
+
+▼sample2-22
+a = "1";
+b = "2";
+console.log(a + b);
+
+
+▼sample2-23
+let s = "Hello";
+
+
+▼sample2-24
+console.log(s.toUpperCase());
+
+
+▼sample2-25
+console.log(s.length);

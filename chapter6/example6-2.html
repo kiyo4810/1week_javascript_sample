@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example6-2</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>計算クラス</h1>
+    <script>
+        //  クラスの定義
+        class Calc{
+            //  コンストラクタ
+            constructor(a, b){
+                this.a = a;
+                this.b = b;
+            }
+            //  加算メソッド
+            add(){
+                let ans = this.a + this.b;
+                return ans;
+            }
+            //  減算メソッド
+            sub(){
+                let ans = this.a - this.b;
+                return ans;
+            }
+        }
+        //  計算処理
+        calc = new Calc(10,5);
+        document.write("<p>a=" + calc.a + "</p>");
+        document.write("<p>b=" + calc.b + "</p>");
+        document.write("<p>a+b=" + calc.add() + "</p>");
+        document.write("<p>a-b=" + calc.sub() + "</p>");
+    </script>
+</body>
+</html>

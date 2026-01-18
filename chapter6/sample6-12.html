@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <title>sample6-12</title>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <h1>クラスのサンプル（1）</h1>
+    <script>
+      //     //  クラスの定義
+      //     class Person{
+      //         //  コンストラクタ
+      //         constructor(name, age){
+      //             this.name = name;
+      //             this.age = age;
+      //         }
+      //         //  メソッド
+      //         information(){
+      //             return "名前:" + this.name + "&nbsp;年齢:" + this.age;
+      //         }
+      //     }
+      //     //  オブジェクト（インスタンス）を生成
+      //     person1 = new Person("山田太郎", 18);
+      //     person2 = new Person("佐藤花子", 17);
+      //     //  情報の表示
+      //     let info1 = person1.information();
+      //     let info2 = person2.information();
+      //     document.write("<p>" + info1 + "</p>");
+      //     document.write("<p>" + info2 + "</p>");
+
+      class Person {
+        constructor(name, age) {
+          this.name = name;
+          this.age = age;
+        }
+        information() {
+          return `名前は${this.name}で年齢は${this.age}です。`;
+        }
+      }
+      Person1 = new Person("あきあき", 41);
+      Person2 = new Person("きよこ", 56);
+      let p = document.createElement("p");
+      let info1 = Person1.information();
+      let info2 = Person2.information();
+      p.innerHTML = info1 + "<br/>" + info2;
+      document.body.appendChild(p);
+    </script>
+  </body>
+</html>

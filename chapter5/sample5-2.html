@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample5-2</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>関数のサンプル②</h1>
+    <script>
+        //  指定した数だけ星を表示する関数
+        function stars(n){
+            document.write("<p>");
+            for(let i = 0; i < n; i++){
+                document.write("★");
+            }
+            document.write("</p>");
+            return; //  省略可能
+        }
+        //  「Hello」という文字列を出力する関数
+        function hello(){
+            document.write("<p>Hello</p>");
+        }
+        //  関数の呼び出し
+        stars(8);
+        stars(2);
+        hello();
+    </script>
+</body>
+</html>

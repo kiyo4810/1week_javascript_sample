@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample7-9</title>
+    <meta charset="UTF-8">
+    <script>
+        function checkInput(){
+            //  ユーザーIDと電話番号のオブジェクト取得
+            let elem_userid = document.getElementById("userid");
+            let elem_tel = document.getElementById("tel");
+            if(elem_userid.value == "" || elem_tel.value == ""){
+                alert("未入力の項目があります");
+                return false;
+            }else{
+                return true;
+            }
+        }
+        </script>
+</head>
+<body>
+    <h1>ユーザー名・電話番号の登録</h1>
+    <!-- 簡単なフォーム -->
+    <form method="get" name="form1" action="result.html">
+        <p>ユーザーID【必須】</p>
+        <input type="text" name="userid" id="userid" size="20"><br/>
+        <p>電話番号【必須】</p>
+        <input type="text" name="tel" id="tel" size="20"><br/>
+        <br>
+        <input type="submit" value="送信" onclick="return checkInput()">
+    </form>
+</body>
+</html>

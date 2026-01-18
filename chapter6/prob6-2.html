@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>prob6-2</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>会社情報</h1>
+    <script>
+        //  会社の情報クラス
+        class Company{
+            //  コンストラクタ
+            constructor(name, address, business){
+                this.name = name;
+                this.address = address;
+                this.business = business;
+            }
+            information(){
+                return this.name + "（" + this.address + "）:" + this.business;
+            }
+        }
+        //  インスタンスの生成
+        let companies = [];
+        companies.push(new Company("日本工業", "東京都荒川区", "製造業"));
+        companies.push(new Company("大阪観光", "大阪市港区", "観光業"));
+        companies.push(new Company("名古屋建設", "愛知県名古屋市", "建設業"));
+        //  情報の表示
+        companies.forEach(function(company){
+            let info = company.information();
+            document.write("<p>" + info + "</p>");
+        });
+    </script>
+</body>
+</html>

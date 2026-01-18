@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample7-5</title>
+    <meta charset="UTF-8">
+    <script>
+        function checkInput(){
+            if(document.form1.userid.value == "" || document.form1.tel.value == ""){
+                alert("未入力の項目があります");
+                return false;
+            }else{
+                return true;
+            }
+        }
+        </script>
+</head>
+<body>
+    <h1>ユーザー名・電話番号の登録</h1>
+    <!-- 簡単なフォーム -->
+    <form method="get" name="form1" action="result.html">
+        <p>ユーザーID【必須】</p>
+        <input type="text" name="userid" size="20"><br/>
+        <p>電話番号【必須】</p>
+        <input type="text" name="tel" size="20"><br/>
+        <br>
+        <input type="submit" value="送信" onclick="return checkInput()">
+    </form>
+</body>
+</html>

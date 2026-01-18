@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sample7-2</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>継承のサンプル（2）</h1>
+    <ul id="studentlist">
+    </ul>
+    <script>
+        //  Personクラス（スーパークラス）の定義
+        class Person{
+            //  コンストラクタ
+            constructor(name, age){
+                this.name = name;
+                this.age = age;
+            }
+            //  メソッド
+            information(){
+                return "名前:" + this.name + "&nbsp;年齢:" + this.age;
+            }
+        }
+        //  Studentクラス（サブクラス）の定義
+        class Student extends Person{
+            //  コンストラクタ（name:名前,age:年齢,grade:学年）
+            constructor(name, age, grade){
+                //  スーパークラスのコンストラクタ呼び出し
+                super(name, age);
+                //  プロパティgradeに値を代入
+                this.grade = grade;
+            }
+            //  メソッド（オーバーライド）
+            information(){
+                return super.information() + "&nbsp;学年:" + this.grade;
+            }
+        }
+        //  インスタンスの生成
+        s = new Student("山田太郎", 18, 3);
+        let info = s.information();
+        document.write("<p>" + info + "</p>");
+    </script>
+</body>
+</html>

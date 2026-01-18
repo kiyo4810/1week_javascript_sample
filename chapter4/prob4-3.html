@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>prob4-3</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>人口が多い国ランキング</h1>
+    <table border="1" style="border-collapse:collapse">
+        <tr>
+            <th>順位</th><th>国名</th><th>人口（億人）</th>
+        </tr>
+        <script>
+            let countries = {
+                "中国":14.48,
+                "インド":14.06,
+                "インドネシア":2.79
+            };
+            // 順位
+            let rank = 1;
+            for(let key in countries){
+                document.write("<tr>");
+                document.write("<th>" + rank + "</th>");
+                document.write("<th>" + key + "</th>");
+                document.write("<td>" + countries[key] + "</td>");
+                document.write("</tr>");
+                rank++;
+            }
+        </script>
+    </table>
+</body>
+</html>

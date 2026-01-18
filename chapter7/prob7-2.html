@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>prob7-2</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>電話番号チェッカー</h1>
+    <!-- ボタンを配置 -->
+    <input type="text" id="telno">
+    <p id="msg">電話番号を入力してください</p>
+    <input type="button" value="確認" id="btn">
+    <!-- イベント処理-->
+    <script>
+        //  ボタンのオブジェクトを取得する
+        let button = document.getElementById("btn");
+        //  ボタンの処理を関数として記述する
+        button.addEventListener("click", function(){
+            //  電話番号の正規表現
+            let tel_exp = /^0[-\d]{11,12}$/;
+            //  メッセージとテキスト入力の要素オブジェクト取得
+            let element = document.getElementById("msg");
+            let telno = document.getElementById("telno");
+            //  入力内容のチェック
+            if(tel_exp.test(telno.value) == true){
+                element.textContent = "電話番号が入力されました";
+            }else{
+                element.textContent = "電話番号ではありません";
+            }
+        });
+    </script>
+</body>
+</html>

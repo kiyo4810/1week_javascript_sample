@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>example5-1</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>最大値を求める関数</h1>
+    <script>
+        //  最大値を求める関数
+        function maxNumber(n1, n2){
+            if(n1 > n2){
+                //  n1のほうが大きければn1を返す
+                return n1;
+            }
+            //  そうでなければn2を返す
+            return n2;
+        }
+        let num1 = 11;
+        let num2 = 16;
+        //  関数の呼び出し
+        let n = maxNumber(num1, num2);
+        //  結果の出力
+        document.write("<p>" + num1 + "と" + num2 + "のうち大きい値は" + n + "です。</p>");
+    </script>
+</body>
+</html>
